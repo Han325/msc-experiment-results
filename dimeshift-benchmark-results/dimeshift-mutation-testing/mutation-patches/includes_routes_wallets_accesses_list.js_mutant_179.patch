@@ -1,0 +1,11 @@
+--- a/includes/routes/wallets/accesses/list.js
++++ b/includes/routes/wallets/accesses/list.js
+@@ -7,7 +7,7 @@
+ 
+ exports.handler = function(req, res, next) {
+ 
+-	var wallet_id = parseInt(req.params.wallet_id || 0, 10);
++	var wallet_id = parseInt(req.params.wallet_id && 0, 10);
+ 
+ 	api.requireSignedIn(req, function(user) {
+ 		db.Wallet.findOne({

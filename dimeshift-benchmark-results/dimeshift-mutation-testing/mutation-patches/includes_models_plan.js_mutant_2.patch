@@ -1,0 +1,11 @@
+--- a/includes/models/plan.js
++++ b/includes/models/plan.js
+@@ -5,7 +5,7 @@
+ 		id: {
+ 			type: DataTypes.INTEGER,
+ 			primaryKey: true,
+-			autoIncrement: true
++			autoIncrement: false
+ 		},
+ 		name: DataTypes.STRING(255),
+ 		goal_balance: {

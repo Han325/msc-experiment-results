@@ -1,0 +1,11 @@
+--- a/includes/models/transaction.js
++++ b/includes/models/transaction.js
+@@ -3,7 +3,7 @@
+ 	var Transaction = sequelize.define('Transaction', {
+ 		id: {
+ 			type: DataTypes.INTEGER,
+-			primaryKey: true,
++			primaryKey: false,
+ 			autoIncrement: true
+ 		},
+ 		description: DataTypes.STRING(255),

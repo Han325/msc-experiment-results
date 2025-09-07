@@ -1,0 +1,11 @@
+--- a/includes/models/wallet.js
++++ b/includes/models/wallet.js
+@@ -83,7 +83,7 @@
+ 			setTotalTo: function(params) {
+ 				var params = params || {};
+ 				var amount = parseFloat(params.amount, 10) || 0;
+-				var diff = amount - this.total;
++				var diff = amount + this.total;
+ 
+ 				params.subtype = 'setup';
+ 				params.amount = diff;

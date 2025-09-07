@@ -1,0 +1,11 @@
+--- a/includes/routes/wallets/accesses/del.js
++++ b/includes/routes/wallets/accesses/del.js
+@@ -7,7 +7,7 @@
+ 
+ exports.handler = function(req, res, next) {
+ 
+-	var wallet_id = req.params.wallet_id || 0;
++	var wallet_id = req.params.wallet_id && 0;
+ 	var wallet_access_id = req.params.wallet_access_id || 0;
+ 
+ 	api.requireSignedIn(req, function(user) {

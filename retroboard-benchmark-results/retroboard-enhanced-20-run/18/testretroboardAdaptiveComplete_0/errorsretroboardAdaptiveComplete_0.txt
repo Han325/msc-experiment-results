@@ -1,0 +1,587 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/vagrant/.m2/repository/ch/qos/logback/logback-classic/1.1.3/logback-classic-1.1.3.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/home/vagrant/.m2/repository/org/evosuite/evosuite-master/1.0.4-SNAPSHOT/evosuite-master-1.0.4-SNAPSHOT.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [ch.qos.logback.classic.util.ContextSelectorStaticBinder]
+SLF4J: Class path contains multiple SLF4J bindings.
+[MASTER] 07:06:11.300 [Thread-3] ERROR ExternalProcessHandler - SLF4J: Class path contains multiple SLF4J bindings.
+
+SLF4J: Found binding in [jar:file:/home/vagrant/.m2/repository/ch/qos/logback/logback-classic/1.1.3/logback-classic-1.1.3.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+[MASTER] 07:06:11.328 [Thread-3] ERROR ExternalProcessHandler - SLF4J: Found binding in [jar:file:/home/vagrant/.m2/repository/ch/qos/logback/logback-classic/1.1.3/logback-classic-1.1.3.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+
+SLF4J: Found binding in [jar:file:/home/vagrant/.m2/repository/org/evosuite/evosuite-master/1.0.4-SNAPSHOT/evosuite-master-1.0.4-SNAPSHOT.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+[MASTER] 07:06:11.351 [Thread-3] ERROR ExternalProcessHandler - SLF4J: Found binding in [jar:file:/home/vagrant/.m2/repository/org/evosuite/evosuite-master/1.0.4-SNAPSHOT/evosuite-master-1.0.4-SNAPSHOT.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+[MASTER] 07:06:11.360 [Thread-3] ERROR ExternalProcessHandler - SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+
+SLF4J: Actual binding is of type [ch.qos.logback.classic.util.ContextSelectorStaticBinder]
+[MASTER] 07:06:13.106 [Thread-3] ERROR ExternalProcessHandler - SLF4J: Actual binding is of type [ch.qos.logback.classic.util.ContextSelectorStaticBinder]
+
+Aug 28, 2025 7:06:47 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:06:47.524 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:06:47 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:06:47.528 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Exception in thread "Thread-4" java.lang.ClassCastException: org.evosuite.testcase.TestChromosome cannot be cast to org.evosuite.testsuite.TestSuiteChromosome
+[MASTER] 07:07:00.609 [Thread-3] ERROR ExternalProcessHandler - Exception in thread "Thread-4" java.lang.ClassCastException: org.evosuite.testcase.TestChromosome cannot be cast to org.evosuite.testsuite.TestSuiteChromosome
+
+	at org.evosuite.statistics.SearchStatistics.currentIndividual(SearchStatistics.java:181)
+[MASTER] 07:07:00.617 [Thread-3] ERROR ExternalProcessHandler - 	at org.evosuite.statistics.SearchStatistics.currentIndividual(SearchStatistics.java:181)
+
+	at org.evosuite.rmi.service.MasterNodeImpl.evosuite_collectStatistics(MasterNodeImpl.java:166)
+[MASTER] 07:07:00.624 [Thread-3] ERROR ExternalProcessHandler - 	at org.evosuite.rmi.service.MasterNodeImpl.evosuite_collectStatistics(MasterNodeImpl.java:166)
+
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[MASTER] 07:07:00.629 [Thread-3] ERROR ExternalProcessHandler - 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+[MASTER] 07:07:00.635 [Thread-3] ERROR ExternalProcessHandler - 	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[MASTER] 07:07:00.642 [Thread-3] ERROR ExternalProcessHandler - 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+	at java.lang.reflect.Method.invoke(Method.java:498)
+[MASTER] 07:07:00.645 [Thread-3] ERROR ExternalProcessHandler - 	at java.lang.reflect.Method.invoke(Method.java:498)
+
+	at sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:357)
+[MASTER] 07:07:00.651 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:357)
+
+	at sun.rmi.transport.Transport$1.run(Transport.java:200)
+[MASTER] 07:07:00.655 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.Transport$1.run(Transport.java:200)
+
+	at sun.rmi.transport.Transport$1.run(Transport.java:197)
+[MASTER] 07:07:00.659 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.Transport$1.run(Transport.java:197)
+
+	at java.security.AccessController.doPrivileged(Native Method)
+[MASTER] 07:07:00.663 [Thread-3] ERROR ExternalProcessHandler - 	at java.security.AccessController.doPrivileged(Native Method)
+
+	at sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+[MASTER] 07:07:00.667 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+
+	at sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:573)
+[MASTER] 07:07:00.673 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:573)
+
+	at sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:834)
+[MASTER] 07:07:00.678 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:834)
+
+	at sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:688)
+[MASTER] 07:07:00.684 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:688)
+
+	at java.security.AccessController.doPrivileged(Native Method)
+[MASTER] 07:07:00.689 [Thread-3] ERROR ExternalProcessHandler - 	at java.security.AccessController.doPrivileged(Native Method)
+
+	at sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:687)
+[MASTER] 07:07:00.694 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:687)
+
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+[MASTER] 07:07:00.700 [Thread-3] ERROR ExternalProcessHandler - 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+[MASTER] 07:07:00.705 [Thread-3] ERROR ExternalProcessHandler - 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+
+	at java.lang.Thread.run(Thread.java:750)
+[MASTER] 07:07:00.708 [Thread-3] ERROR ExternalProcessHandler - 	at java.lang.Thread.run(Thread.java:750)
+
+	at sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:303)
+[MASTER] 07:07:00.714 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:303)
+
+	at sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:279)
+[MASTER] 07:07:00.719 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:279)
+
+	at sun.rmi.server.UnicastRef.invoke(UnicastRef.java:164)
+[MASTER] 07:07:00.723 [Thread-3] ERROR ExternalProcessHandler - 	at sun.rmi.server.UnicastRef.invoke(UnicastRef.java:164)
+
+	at java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:235)
+[MASTER] 07:07:00.730 [Thread-3] ERROR ExternalProcessHandler - 	at java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:235)
+
+	at java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:180)
+[MASTER] 07:07:00.736 [Thread-3] ERROR ExternalProcessHandler - 	at java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:180)
+
+	at com.sun.proxy.$Proxy7.evosuite_collectStatistics(Unknown Source)
+[MASTER] 07:07:00.740 [Thread-3] ERROR ExternalProcessHandler - 	at com.sun.proxy.$Proxy7.evosuite_collectStatistics(Unknown Source)
+
+	at org.evosuite.rmi.service.ClientNodeImpl.updateStatistics(ClientNodeImpl.java:237)
+[MASTER] 07:07:00.746 [Thread-3] ERROR ExternalProcessHandler - 	at org.evosuite.rmi.service.ClientNodeImpl.updateStatistics(ClientNodeImpl.java:237)
+
+	at org.evosuite.statistics.StatisticsSender.sendIndividualToMaster(StatisticsSender.java:75)
+[MASTER] 07:07:00.751 [Thread-3] ERROR ExternalProcessHandler - 	at org.evosuite.statistics.StatisticsSender.sendIndividualToMaster(StatisticsSender.java:75)
+
+	at org.evosuite.statistics.StatisticsListener$1.run(StatisticsListener.java:71)
+[MASTER] 07:07:00.756 [Thread-3] ERROR ExternalProcessHandler - 	at org.evosuite.statistics.StatisticsListener$1.run(StatisticsListener.java:71)
+
+Aug 28, 2025 7:11:20 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:11:20.423 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:11:20 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:11:20.425 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:14:48 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:14:48.271 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:14:48 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:14:48.273 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:20:28 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:20:28.233 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:20:28 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:20:28.236 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:20:54 AM po_utils.PageObjectLogging logInfo
+[MASTER] 07:20:54.267 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:20:54 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 07:20:54.276 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 07:20:54.277 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 07:20:54.277 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 7:26:01 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:26:01.770 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:26:01 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:26:01.773 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:31:05 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:31:05.310 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:31:05 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:31:05.313 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:35:28 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:35:28.867 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:35:28 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:35:28.870 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:40:10 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:40:10.122 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:40:10 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:40:10.126 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:45:00 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:45:00.709 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:45:00 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:45:00.712 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:50:16 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:50:16.238 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:50:16 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:50:16.241 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:50:31 AM po_utils.PageObjectLogging logInfo
+[MASTER] 07:50:31.310 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:50:31 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 07:50:31.321 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 07:50:31.321 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 07:50:31.322 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 7:50:35 AM po_utils.PageObjectLogging logInfo
+[MASTER] 07:50:35.297 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:50:35 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 07:50:35.306 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 07:50:35.307 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 07:50:35.307 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 7:55:14 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:55:14.134 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:55:14 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:55:14.137 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 7:59:32 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 07:59:32.137 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 7:59:32 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 07:59:32.140 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:03:33 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:03:33.770 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:03:33 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:03:33.772 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:03:49 AM po_utils.PageObjectLogging logInfo
+[MASTER] 08:03:49.525 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:03:49 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 08:03:49.534 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 08:03:49.534 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 08:03:49.535 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 8:08:11 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:08:12.008 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:08:11 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:08:12.018 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:08:25 AM po_utils.PageObjectLogging logInfo
+[MASTER] 08:08:25.959 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:08:25 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 08:08:25.969 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 08:08:25.969 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 08:08:25.969 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 8:08:38 AM po_utils.PageObjectLogging logInfo
+[MASTER] 08:08:38.311 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:08:38 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 08:08:38.320 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 08:08:38.321 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 08:08:38.321 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 8:12:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:12:43.314 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:12:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:12:43.321 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:13:06 AM po_utils.PageObjectLogging logInfo
+[MASTER] 08:13:06.111 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:13:06 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 08:13:06.121 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 08:13:06.121 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 08:13:06.121 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 8:16:59 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:16:59.249 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:16:59 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:16:59.252 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:22:12 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:22:12.777 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:22:12 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:22:12.780 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:26:02 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:26:02.017 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:26:02 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:26:02.019 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:29:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:29:43.148 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:29:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:29:43.151 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:30:10 AM po_utils.PageObjectLogging logInfo
+[MASTER] 08:30:10.539 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:30:10 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 08:30:10.550 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 08:30:10.550 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 08:30:10.550 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 8:34:39 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:34:39.768 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:34:39 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:34:39.771 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:37:54 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:37:54.675 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:37:54 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:37:54.678 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:42:11 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:42:11.404 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:42:11 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:42:11.406 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:46:34 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:46:34.303 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:46:34 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:46:34.306 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:51:33 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:51:33.544 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:51:33 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:51:33.547 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:55:27 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:55:27.919 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:55:27 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:55:27.922 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 8:59:51 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 08:59:51.650 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 8:59:51 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 08:59:51.652 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:04:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:04:43.502 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:04:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:04:43.505 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:07:46 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:07:46.878 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:07:46 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:07:46.882 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:08:04 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:08:04.383 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:08:04 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:08:04.386 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:08:19 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:08:19.266 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:08:19 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:08:19.276 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:08:19.280 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:08:19.281 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:08:23 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:08:23.352 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:08:23 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:08:23.361 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:08:23.361 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:08:23.361 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:08:35 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:08:35.279 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:08:35 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:08:35.281 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:08:53 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:08:53.351 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:08:53 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:08:53.353 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:09:18 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:09:18.410 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:09:18 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:09:18.419 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:09:18.420 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:09:18.420 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:09:22 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:09:22.939 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:09:22 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:09:22.941 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:09:34 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:09:34.979 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:09:34 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:09:34.981 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:09:44 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:09:44.651 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:09:44 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:09:44.653 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:10:11 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:10:11.879 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:10:11 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:10:11.881 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:10:20 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:10:20.127 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:10:20 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:10:20.131 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:10:36 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:10:36.886 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:10:36 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:10:36.888 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:10:49 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:10:49.726 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:10:49 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:10:49.735 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:10:49.736 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:10:49.736 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:10:52 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:10:52.815 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:10:52 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:10:52.824 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:10:52.824 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:10:52.825 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:11:05 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:11:05.430 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:11:05 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:11:05.432 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:11:30 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:11:30.158 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:11:30 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:11:30.168 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:11:30.168 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:11:30.168 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:11:34 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:11:34.658 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:11:34 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:11:34.660 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:11:53 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:11:53.580 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:11:53 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:11:53.582 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:12:01 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:12:01.942 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:12:01 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:12:01.944 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:12:18 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:12:18.169 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:12:18 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:12:18.171 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:12:33 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:12:33.840 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:12:33 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:12:33.842 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:12:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:12:43.599 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:12:43 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:12:43.602 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:13:00 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:13:00.120 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:13:00 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:13:00.122 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:13:23 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:13:23.510 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:13:23 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:13:23.520 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:13:23.520 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:13:23.520 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:13:28 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+[MASTER] 09:13:28.089 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:13:28 AM org.openqa.selenium.remote.ProtocolHandshake createSession
+
+INFO: Detected dialect: OSS
+[MASTER] 09:13:28.091 [Thread-3] ERROR ExternalProcessHandler - INFO: Detected dialect: OSS
+
+Aug 28, 2025 9:13:41 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:13:41.786 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:13:41 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:13:41.797 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:13:41.797 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:13:41.797 [Thread-3] ERROR ExternalProcessHandler - 
+
+Aug 28, 2025 9:13:44 AM po_utils.PageObjectLogging logInfo
+[MASTER] 09:13:44.946 [Thread-3] ERROR ExternalProcessHandler - Aug 28, 2025 9:13:44 AM po_utils.PageObjectLogging logInfo
+
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+[MASTER] 09:13:44.956 [Thread-3] ERROR ExternalProcessHandler - INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+[MASTER] 09:13:44.957 [Thread-3] ERROR ExternalProcessHandler - 
+
+
+[MASTER] 09:13:44.957 [Thread-3] ERROR ExternalProcessHandler - 
+

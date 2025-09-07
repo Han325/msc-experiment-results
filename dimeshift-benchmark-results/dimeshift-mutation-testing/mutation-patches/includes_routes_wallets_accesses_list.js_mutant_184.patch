@@ -1,0 +1,11 @@
+--- a/includes/routes/wallets/accesses/list.js
++++ b/includes/routes/wallets/accesses/list.js
+@@ -17,7 +17,7 @@
+ 				}
+ 			})
+ 			.then(function(wallet) {
+-				if (!wallet) throw new errors.HaveNoRightsError();
++				if (wallet) throw new errors.HaveNoRightsError();
+ 				return db.WalletAccess.findAll({
+ 					where: {
+ 						wallet_id: wallet_id

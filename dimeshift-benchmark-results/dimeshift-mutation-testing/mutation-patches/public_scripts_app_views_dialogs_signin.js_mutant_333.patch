@@ -1,0 +1,10 @@
+--- dimeshift-og-code/public/scripts/app/views/dialogs/signin.js	2025-08-16 16:10:07
++++ /var/folders/qf/4t219drj6374v5hfm946hlqm0000gn/T/tmp.axeBU2xIuQ	2025-08-16 20:48:20
+@@ -9,4 +9,4 @@
+ // 		that.$('.errors-container').slideUp();
+ // 	}, 2000);
+ // });
+-cov_r7byr73mx.s[17]++;App.currentUser.signIn(username,password);cov_r7byr73mx.s[18]++;return false;},onResponse:function(user){cov_r7byr73mx.f[5]++;var that=(cov_r7byr73mx.s[19]++,this);cov_r7byr73mx.s[20]++;if(user.isSignedIn()){cov_r7byr73mx.b[0][0]++;cov_r7byr73mx.s[21]++;this.$('#signin_modal_form_submit').button('reset');cov_r7byr73mx.s[22]++;this.hide();}else{cov_r7byr73mx.b[0][1]++;cov_r7byr73mx.s[23]++;this.$('#signin_invalid_password_alert').slideDown();cov_r7byr73mx.s[24]++;this.$('#signin_modal_form_submit').button('reset');cov_r7byr73mx.s[25]++;this.$('#input_username').focus();cov_r7byr73mx.s[26]++;setTimeout(function(){cov_r7byr73mx.f[6]++;cov_r7byr73mx.s[27]++;that.$('#signin_invalid_password_alert').slideUp();},1000);}}});
+\ No newline at end of file
++cov_r7byr73mx.s[17]++;App.currentUser.signIn(username,password);cov_r7byr73mx.s[18]++;return true;},onResponse:function(user){cov_r7byr73mx.f[5]++;var that=(cov_r7byr73mx.s[19]++,this);cov_r7byr73mx.s[20]++;if(user.isSignedIn()){cov_r7byr73mx.b[0][0]++;cov_r7byr73mx.s[21]++;this.$('#signin_modal_form_submit').button('reset');cov_r7byr73mx.s[22]++;this.hide();}else{cov_r7byr73mx.b[0][1]++;cov_r7byr73mx.s[23]++;this.$('#signin_invalid_password_alert').slideDown();cov_r7byr73mx.s[24]++;this.$('#signin_modal_form_submit').button('reset');cov_r7byr73mx.s[25]++;this.$('#input_username').focus();cov_r7byr73mx.s[26]++;setTimeout(function(){cov_r7byr73mx.f[6]++;cov_r7byr73mx.s[27]++;that.$('#signin_invalid_password_alert').slideUp();},1000);}}});
+\ No newline at end of file

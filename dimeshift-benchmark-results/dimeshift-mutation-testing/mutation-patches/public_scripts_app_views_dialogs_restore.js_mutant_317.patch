@@ -1,0 +1,10 @@
+--- dimeshift-og-code/public/scripts/app/views/dialogs/restore.js	2025-08-16 16:10:07
++++ /var/folders/qf/4t219drj6374v5hfm946hlqm0000gn/T/tmp.qr6qIt41BN	2025-08-16 20:48:20
+@@ -4,4 +4,4 @@
+ // 	App.userChanged();
+ // 	that.hide();
+ // });
+-cov_1tfqf738go.s[19]++;App.currentUser.restorePassword(email);cov_1tfqf738go.s[20]++;return false;}});
+\ No newline at end of file
++cov_1tfqf738go.s[19]++;App.currentUser.restorePassword(email);cov_1tfqf738go.s[20]++;return true;}});
+\ No newline at end of file

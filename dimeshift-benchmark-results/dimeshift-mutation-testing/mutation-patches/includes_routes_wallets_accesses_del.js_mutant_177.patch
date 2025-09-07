@@ -1,0 +1,11 @@
+--- a/includes/routes/wallets/accesses/del.js
++++ b/includes/routes/wallets/accesses/del.js
+@@ -22,7 +22,7 @@
+ 				if (!wallet_access) throw new errors.HaveNoRightsError();
+ 				return wallet_access.destroy();
+ 			}).then(function(wallet_access) {
+-				res.send(true);
++				res.send(false);
+ 				next();
+ 			});
+ 	});

@@ -1,0 +1,11 @@
+--- a/includes/models/wallet.js
++++ b/includes/models/wallet.js
+@@ -3,7 +3,7 @@
+ 	var Wallet = sequelize.define('Wallet', {
+ 		id: {
+ 			type: DataTypes.INTEGER,
+-			primaryKey: true,
++			primaryKey: false,
+ 			autoIncrement: true
+ 		},
+ 		name: DataTypes.STRING(255),

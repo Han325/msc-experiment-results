@@ -1,0 +1,11 @@
+--- a/includes/routes/wallets/accesses/post.js
++++ b/includes/routes/wallets/accesses/post.js
+@@ -18,7 +18,7 @@
+ 				}
+ 			})
+ 			.then(function(wallet) {
+-				if (!wallet) throw new errors.HaveNoRightsError();
++				if (false) throw new errors.HaveNoRightsError();
+ 				return wallet.giveAccess({
+ 					email: to_email
+ 				});

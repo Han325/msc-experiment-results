@@ -1,0 +1,15 @@
+--- dimeshift-og-code/includes/routes/plans/post.js	2025-08-16 16:10:06
++++ /var/folders/qf/4t219drj6374v5hfm946hlqm0000gn/T/tmp.4ZezHPsAPh	2025-08-16 20:48:20
+@@ -22,12 +22,6 @@
+ 	};
+ 
+ 	api.requireSignedIn(req, function(user) {
+-		user.addUserPlan(data).then(function(plan) {
+-			/// loads it from db, to be sure:
+-			user.getUserPlan(plan.id).then(function(resPlan) {
+-				res.send(resPlan);
+-				next();
+-			});
+ 		});
+ 	});
+ 

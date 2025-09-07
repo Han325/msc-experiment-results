@@ -1,0 +1,11 @@
+--- a/includes/models/transaction.js
++++ b/includes/models/transaction.js
+@@ -54,7 +54,7 @@
+ 		instanceMethods: {
+ 			deleteAndCheckWallet: function() {
+ 
+-				var setUpDiff = -this.amount;
++				var setUpDiff = +this.amount;
+ 				var wallet_id = this.wallet_id;
+ 				var this_datetime = this.datetime;
+ 				var this_id = this.id;

@@ -1,0 +1,11 @@
+--- a/includes/models/plan.js
++++ b/includes/models/plan.js
+@@ -4,7 +4,7 @@
+ 	var Plan = sequelize.define('Plan', {
+ 		id: {
+ 			type: DataTypes.INTEGER,
+-			primaryKey: true,
++			primaryKey: false,
+ 			autoIncrement: true
+ 		},
+ 		name: DataTypes.STRING(255),

@@ -1,0 +1,683 @@
+============================================================
+PHASE 1: Setting up global environment for project 'retroboard'...
+============================================================
+Starting shared services (Chrome container)...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 2/2
+ ✔ Container retroboard           Started                                                                                                               3.8s 
+ ✔ Container retroboard-chrome-1  Running                                                                                                               0.0s 
+Starting Express server for coverage...
+Waiting a few seconds for services to settle...
+Express server listening on port 7014
+============================================================
+PHASE 2: Starting mutation testing loop...
+============================================================
+------------------------------------------------------------
+Processing Mutant #1: app_modules_board_posts_state.js_mutant_15.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_board_posts_state.js_mutant_15.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        3.9s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 3:59:30 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:00:11 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:00:27 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 4:00:43 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:01:06 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #2: app_modules_board_posts_state.js_mutant_4.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_board_posts_state.js_mutant_4.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        2.3s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 4:08:12 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:08:58 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:09:12 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 4:09:30 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:09:53 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #3: app_modules_board_session_selectors.js_mutant_48.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_board_session_selectors.js_mutant_48.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        2.4s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 4:17:16 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:18:04 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:18:19 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 4:18:36 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:18:58 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #4: app_modules_board_session_state.js_mutant_53.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_board_session_state.js_mutant_53.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        2.5s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 4:27:32 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:28:32 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:28:53 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 4:29:10 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:29:37 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #5: app_modules_board_session_state.js_mutant_55.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_board_session_state.js_mutant_55.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        2.3s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 4:38:05 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:38:14 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+test0: run 1 failed with sleep timeout 0.
+Aug 29, 2025 4:38:20 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:38:28 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+test0: run 2 failed with sleep timeout 250.
+Aug 29, 2025 4:38:32 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:38:40 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+test0: run 3 failed with sleep timeout 500.
+test0: giving up after 3 failures.
+Test suite bug found in /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0.
+Repeat execution of test suite /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0 or change it with another one.
+  -> FAILURE: Test suite bug found in /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0.
+TESTS FAILED: At least one test suite reported a failure.
+STATUS: KILLED by test suite
+------------------------------------------------------------
+Processing Mutant #6: app_modules_configuration_state.js_mutant_73.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_configuration_state.js_mutant_73.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        3.0s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 4:45:58 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:46:51 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:47:10 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 4:47:28 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:47:54 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #7: app_modules_configuration_state.js_mutant_75.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_configuration_state.js_mutant_75.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        3.0s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 4:56:08 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:57:09 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:57:28 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 4:57:47 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 4:58:12 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #8: app_modules_sagas.js_mutant_92_partial.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_sagas.js_mutant_92_partial.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        2.9s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 5:06:27 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:07:18 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:07:37 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 5:07:56 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:08:23 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #9: app_modules_sagas.js_mutant_93.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_sagas.js_mutant_93.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        2.7s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 5:16:22 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:17:17 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:17:33 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 5:17:52 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:18:19 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #10: app_modules_state.js_mutant_94.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_state.js_mutant_94.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        4.0s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 5:26:38 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:27:38 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:27:58 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 5:28:16 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:28:42 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #11: app_modules_state.js_mutant_95_partial.patch
+------------------------------------------------------------
+--- Applying Mutant: app_modules_state.js_mutant_95_partial.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        3.1s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 5:37:00 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:37:51 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:38:08 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 5:38:24 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:38:48 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #12: app_store_configureStore.js_mutant_100.patch
+------------------------------------------------------------
+--- Applying Mutant: app_store_configureStore.js_mutant_100.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        3.8s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 5:47:05 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:48:01 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:48:19 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 5:48:38 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:49:05 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+------------------------------------------------------------
+Processing Mutant #13: app_store_configureStore.js_mutant_116.patch
+------------------------------------------------------------
+--- Applying Mutant: app_store_configureStore.js_mutant_116.patch ---
+  -> Project:           retroboard
+  -> Compose Directory:   /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+  -> Working Code Dir:    /home/vagrant-cc-enhanced/Desktop/retroboard-code
+  -> Original Code Dir:   /home/vagrant-cc-enhanced/Desktop/retroboard-og-code
+------------------------------------------------------------
+[Step 1/5] Stopping service 'webapp'...
+[Step 2/5] Restoring clean code from '/home/vagrant-cc-enhanced/Desktop/retroboard-og-code'...
+  -> Clean code restored.
+[Step 3/5] Applying patch...
+  -> Patch applied successfully.
+[Step 4/5] Starting service 'webapp' with mutated code...
+[+] Building 0.0s (0/0)                                                                                                                                      
+[+] Running 1/1
+ ✔ Container retroboard  Started                                                                                                                        3.0s 
+[Step 5/5] Waiting for container 'retroboard' to become healthy...
+------------------------------------------------------------
+SUCCESS: Mutant applied. Container is healthy.
+Mutant started successfully. Executing test suites (Attempt 1/3)...
+Starting test execution against the currently running application...
+* Running Test Suite: /home/vagrant-cc-enhanced/workspace/test-generation-results/resultsRetroboard/15/testretroboardLLM_0
+
+Project name: retroboard
+Session file name: mutation_run
+Database port for remote connection: 0
+Application port for remote connection: 3000
+Chromedriver port: 4444
+Project folder: /home/vagrant-cc-enhanced/workspace/fse2019/retroboard
+Express server port: 7014
+Test suite counter: 0
+
+Aug 29, 2025 5:57:22 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:58:20 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:58:38 PM po_utils.PageObjectLogging logInfo
+INFO: waitForElementBeingPresentOnPage timeout exception: unable to locate the element By.xpath: //button[text()="Create a new session"]
+
+
+Aug 29, 2025 5:58:56 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+Aug 29, 2025 5:59:24 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: OSS
+  -> SUCCESS: Test suite completed without errors.
+TESTS PASSED: All test suites completed successfully.
+STATUS: SURVIVED (All tests passed)
+============================================================
+PHASE 3: Final Report and Cleanup
+============================================================
+Stopping final webapp container...
+Total Mutants Processed: 13
+  -> Untestable (failed to start): 0
+  -> Unstable (test errors):     0
+------------------------------------------------------------
+Truly Testable Mutants: 13
+  -> KILLED by tests:    1
+  -> SURVIVED tests:   12
+------------------------------------------------------------
+FINAL MUTATION SCORE: 7.69%
+============================================================
+Cleaning up global services...
+[+] Running 3/3
+ ✔ Container retroboard-chrome-1  Removed                                                                                                               2.7s 
+ ✔ Container retroboard           Removed                                                                                                               0.1s 
+ ✔ Network retroboard_default     Removed                                                                                                               0.3s 
+Done.
